@@ -1,0 +1,212 @@
+<!--
+  =========================================================
+  📄 README — Triple E Movies Landing Page
+  =========================================================
+  🎬 Project Name: Triple E Movies
+  🧱 Tech Stack: HTML, Tailwind CSS (via CDN), JavaScript
+  🎯 Description:
+      A Netflix-inspired movie landing page displaying 10
+      current popular movies with poster images and titles.
+      It features a dark cinematic theme, a hero section, 
+      and a responsive movie grid layout.
+
+  🧩 File Structure:
+      /triple-e-movies
+      ├── index.html
+      ├── style.css
+      └── script.js
+
+  🚀 How to Use:
+      1. Download all files into one folder.
+      2. Open index.html in your browser.
+      3. Modify movie titles or images if needed.
+      4. Tailwind is loaded via CDN — no installation required.
+
+  💡 Credits:
+      - Movie posters from TMDB (The Movie Database)
+      - Built with ❤ by Eguono Ejogbamu
+  =========================================================
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Triple E Movies</title>
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body class="bg-black text-white font-[Poppins]">
+    <!-- Navbar -->
+    <header
+      class="flex justify-between items-center px-6 py-4 bg-black fixed top-0 w-full z-50 shadow-md"
+    >
+      <h1 class="text-3xl font-bold text-red-600 tracking-wide">
+        Triple E Movies
+      </h1>
+      <nav>
+        <ul class="flex space-x-6 text-gray-300">
+          <li class="hover:text-white cursor-pointer">Home</li>
+          <li class="hover:text-white cursor-pointer">Movies</li>
+          <li class="hover:text-white cursor-pointer">Series</li>
+          <li class="hover:text-white cursor-pointer">My List</li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section
+      class="relative w-full h-[80vh] bg-cover bg-center flex flex-col justify-end"
+      style="
+        background-image: url('https://image.tmdb.org/t/p/original/r9PkFnRUIthgBp2JZZzD380MWZy.jpg');
+      "
+    >
+      <div
+        class="bg-gradient-to-t from-black via-transparent to-transparent absolute inset-0"
+      ></div>
+      <div class="relative z-10 p-10 md:p-16">
+        <h2 class="text-4xl md:text-6xl font-bold mb-3">Kung Fu Panda 4</h2>
+        <p class="text-gray-300 max-w-md mb-6">
+          Po must train a new warrior when he's chosen to become the spiritual
+          leader of the Valley of Peace.
+        </p>
+        <button
+          class="bg-red-600 hover:bg-red-700 text-white px-6 py-2 rounded-lg font-semibold transition"
+        >
+          ▶ Watch Now
+        </button>
+      </div>
+    </section>
+
+    <!-- Movie Section -->
+    <section class="px-6 md:px-12 py-12 mt-10">
+      <h3 class="text-2xl font-semibold mb-6">Trending Now</h3>
+
+      <div
+        class="grid gap-4 grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5"
+      >
+        <div class="movie-card group relative cursor-pointer">
+          <img
+            src="https://image.tmdb.org/t/p/w500/xg27NrXi7VXCGUr7MG75UqLl6Vg.jpg"
+            alt="Deadpool & Wolverine"
+            class="w-full rounded-lg transition-transform duration-300 group-hover:scale-105"
+          />
+          <p class="mt-2 text-sm text-gray-300 text-center">
+            Deadpool & Wolverine
+          </p>
+        </div>
+
+        <div class="movie-card group">
+          <img
+            src="https://image.tmdb.org/t/p/w500/2cxhvwyEwRlysAmRH4iodkvo0z5.jpg"
+            alt="Inside Out 2"
+            class="w-full rounded-lg transition-transform duration-300 group-hover:scale-105"
+          />
+          <p class="mt-2 text-sm text-gray-300 text-center">Inside Out 2</p>
+        </div>
+
+        <div class="movie-card group">
+          <img
+            src="https://image.tmdb.org/t/p/w500/e3gVl1gnxEFKLTF6pn6KRqUPi9K.jpg"
+            alt="Dune: Part Two"
+            class="w-full rounded-lg transition-transform duration-300 group-hover:scale-105"
+          />
+          <p class="mt-2 text-sm text-gray-300 text-center">Dune: Part Two</p>
+        </div>
+
+        <div class="movie-card group">
+          <img
+            src="https://image.tmdb.org/t/p/w500/9X7YweCJw3q8Mcf6GadxReFEksM.jpg"
+            alt="The Batman"
+            class="w-full rounded-lg transition-transform duration-300 group-hover:scale-105"
+          />
+          <p class="mt-2 text-sm text-gray-300 text-center">The Batman</p>
+        </div>
+
+        <div class="movie-card group">
+          <img
+            src="https://image.tmdb.org/t/p/w500/qb6PcL0XfFSQd3j8X7JfH5HyJv4.jpg"
+            alt="Venom: The Last Dance"
+            class="w-full rounded-lg transition-transform duration-300 group-hover:scale-105"
+          />
+          <p class="mt-2 text-sm text-gray-300 text-center">
+            Venom: The Last Dance
+          </p>
+        </div>
+
+        <div class="movie-card group">
+          <img
+            src="https://image.tmdb.org/t/p/w500/Asg2UUwipAdE27QqCj4l1qgGgfT.jpg"
+            alt="Beetlejuice Beetlejuice"
+            class="w-full rounded-lg transition-transform duration-300 group-hover:scale-105"
+          />
+          <p class="mt-2 text-sm text-gray-300 text-center">
+            Beetlejuice Beetlejuice
+          </p>
+        </div>
+
+        <div class="movie-card group">
+          <img
+            src="https://image.tmdb.org/t/p/w500/vZloFAK7NmvMGKE7VkF5UHaz0I.jpg"
+            alt="John Wick 4"
+            class="w-full rounded-lg transition-transform duration-300 group-hover:scale-105"
+          />
+          <p class="mt-2 text-sm text-gray-300 text-center">John Wick 4</p>
+        </div>
+
+        <div class="movie-card group">
+          <img
+            src="https://image.tmdb.org/t/p/w500/8Vt6mWEReuy4Of61Lnj5Xj704m8.jpg"
+            alt="Spider-Man: Across the Spider-Verse"
+            class="w-full rounded-lg transition-transform duration-300 group-hover:scale-105"
+          />
+          <p class="mt-2 text-sm text-gray-300 text-center">
+            Spider-Man: Across the Spider-Verse
+          </p>
+        </div>
+
+        <div class="movie-card group">
+          <img
+            src="https://image.tmdb.org/t/p/w500/sm8iVzA7kRp0d4BSIsgXjsSBMKV.jpg"
+            alt="Fast X"
+            class="w-full rounded-lg transition-transform duration-300 group-hover:scale-105"
+          />
+          <p class="mt-2 text-sm text-gray-300 text-center">Fast X</p>
+        </div>
+
+        <div class="movie-card group">
+          <img
+            src="https://image.tmdb.org/t/p/w500/2qlqwuM0ljwC8J4ITkuN8pE2FZV.jpg"
+            alt="Mission: Impossible 7"
+            class="w-full rounded-lg transition-transform duration-300 group-hover:scale-105"
+          />
+          <p class="mt-2 text-sm text-gray-300 text-center">
+            Mission: Impossible 7
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer
+      class="bg-black text-gray-400 text-center py-6 border-t border-gray-800"
+    >
+      <p>&copy; 2025 Triple E Movies. All rights reserved.</p>
+    </footer>
+
+    <!-- External JS -->
+    <script src="script.js"></script>
+  </body>
+</html>

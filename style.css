@@ -1,0 +1,20 @@
+/* Custom Netflix-like styling */
+body {
+  scroll-behavior: smooth;
+}
+
+.movie-card img {
+  transition: transform 0.3s ease;
+}
+
+.movie-card:hover img {
+  transform: scale(1.05);
+}
+
+.movie-card p {
+  transition: color 0.3s ease;
+}
+
+.movie-card:hover p {
+  color: #fff;
+}
